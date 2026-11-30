@@ -1,0 +1,16 @@
+{
+  "sensors": [
+    "Accelerometer1RMS",
+    "Accelerometer2RMS",
+    "Current",
+    "Pressure",
+    "Temperature",
+    "Thermocouple",
+    "Voltage",
+    "Volume Flow RateRMS"
+  ],
+  "win": 30,
+  "hidden": 32,
+  "latent": 8,
+  "threshold": 0.915613055229187
+}
